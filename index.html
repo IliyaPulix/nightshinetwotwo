@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobile Car Detailing Melbourne | Rippa Car Detailing</title>
+  <meta name="description" content="Mobile car detailing across Greater Melbourne. Exterior, interior and full details, paint correction, ceramic coating, headlights and tint. We come to you." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#040404" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:site_name" content="Rippa Car Detailing" />
+  <meta property="og:title" content="Mobile Car Detailing Melbourne | Rippa Car Detailing" />
+  <meta property="og:description" content="Mobile car detailing across Greater Melbourne. Exterior, interior and full details, paint correction, ceramic coating, headlights and tint. We come to you." />
+  <meta property="og:image" content="assets/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Rippa Car Detailing, mobile car detailing in Melbourne" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- site-url: build.mjs adds the address tags here once SITE_URL is filled in -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/pinyonscript/v24/6xKpdSJbL9-e9LuoeQiDRQR8WOXaOg.woff2" />
+  <link rel="stylesheet" href="styles.css?v=118" />
+  <!-- If the scripts are very slow or blocked, drop the loading screen and show the plain page. -->
+  <script>document.documentElement.classList.add('js', 'is-packed'); window.__slow = setTimeout(() => document.documentElement.classList.remove('js'), 9000);</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="script.js?v=113"></script>
+  <!-- For Google. Phone, address, hours and ratings are left out on purpose until the real ones are known. -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutomotiveBusiness",
+      "name": "Rippa Car Detailing",
+      "description": "Mobile car detailing across Greater Melbourne. Exterior, interior and full details, paint correction, ceramic coating, headlights and tint. We come to you.",
+      "areaServed": { "@type": "City", "name": "Melbourne", "containedInPlace": { "@type": "State", "name": "Victoria" } },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Car detailing services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior Detail" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior Detail" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full Detail (Interior and Exterior)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paint Correction and Machine Polishing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceramic Coating" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Headlight Restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Window Tinting" } }
+        ]
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="pd">
+      <div class="pd__glow"></div>
+      <i class="pd__drop"><svg viewBox="0 0 24 34"><path d="M12 0C12 0 24 15 24 22A12 12 0 0 1 0 22C0 15 12 0 12 0Z" fill="url(#pd-drop)"/><ellipse cx="7.6" cy="21" rx="2.4" ry="4.6" fill="#fff" opacity=".8"/></svg></i>
+      <div class="pd__lock">
+        <div class="pd__stage">
+          <svg class="pd__liquid" viewBox="0 0 400 400">
+            <defs>
+              <radialGradient id="pd-drop" cx=".36" cy=".62" r=".7"><stop offset="0" stop-color="#ff7a8c"/><stop offset=".45" stop-color="#fe2e4b"/><stop offset="1" stop-color="#8f0c22"/></radialGradient>
+              <filter id="pd-goo" filterUnits="userSpaceOnUse" x="10" y="50" width="380" height="250" color-interpolation-filters="sRGB">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/>
+                <feColorMatrix in="b" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -11" result="goo"/>
+                <feGaussianBlur in="goo" stdDeviation="3.5" result="soft"/>
+                <feSpecularLighting in="soft" surfaceScale="6" specularConstant="1" specularExponent="26" lighting-color="#fff" result="spec"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+                <feComposite in="spec" in2="goo" operator="in" result="shine"/>
+                <feComposite in="goo" in2="shine" operator="arithmetic" k2="1" k3=".8"/>
+              </filter>
+            </defs>
+            <g class="pd__goo" filter="url(#pd-goo)" fill="#e81f3d">
+              <ellipse class="pd__pool" cx="200" cy="274" rx="3" ry="3"/>
+              <circle class="pd__hit" cx="200" cy="262" r="0"/>
+              <circle class="pd__dot" cx="200" cy="262" r="0"/><circle class="pd__dot" cx="200" cy="262" r="0"/><circle class="pd__dot" cx="200" cy="262" r="0"/>
+              <circle class="pd__dot" cx="200" cy="262" r="0"/><circle class="pd__dot" cx="200" cy="262" r="0"/><circle class="pd__dot" cx="200" cy="262" r="0"/>
+              <g transform="translate(91 92) scale(3.4)"><g class="pd__rise"><path transform="translate(8 0) skewX(-12)" fill-rule="evenodd" d="M14 10H38A14 14 0 0 1 42.5 37.2L52 54H39.5L31 38H25V54H14ZM25 19.5V28.5H37A4.5 4.5 0 0 0 37 19.5Z"/></g></g>
+            </g>
+          </svg>
+          <svg class="pd__mark" viewBox="0 0 400 400"><use href="#rp-mark" x="91" y="92" width="218" height="218"/></svg>
+        </div>
+        <div class="pd__name"><span class="pd__word">Rippa</span><span class="pd__sub mono">Car detailing · Melbourne</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label mono">View</span></div></div>
+
+  <!-- SVG sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="rp-gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b80" /><stop offset=".4" stop-color="#fe2e4b" /><stop offset="1" stop-color="#b3142d" /></linearGradient>
+      <!-- speed cut through the R -->
+      <mask id="rp-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff" /><path d="M2 48L62 32.5" stroke="#000" stroke-width="3.6" /></mask>
+      <symbol id="rp-mark" viewBox="0 0 64 64"><g transform="translate(8 0) skewX(-12)"><path fill-rule="evenodd" d="M14 10H38A14 14 0 0 1 42.5 37.2L52 54H39.5L31 38H25V54H14ZM25 19.5V28.5H37A4.5 4.5 0 0 0 37 19.5Z" fill="url(#rp-gloss)" mask="url(#rp-cut)" /></g></symbol>
+      <symbol id="rp-glyph" viewBox="0 0 64 64"><g transform="translate(8 0) skewX(-12)"><path fill-rule="evenodd" d="M14 10H38A14 14 0 0 1 42.5 37.2L52 54H39.5L31 38H25V54H14ZM25 19.5V28.5H37A4.5 4.5 0 0 0 37 19.5Z" fill="currentColor" mask="url(#rp-cut)" /></g></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z" fill="currentColor"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.5 4-2 1.4a11 11 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Navigation -->
+  <header class="nav" data-nav>
+    <a href="#top" class="brand" aria-label="Rippa Car Detailing, home">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#rp-mark" /></svg>
+      <span class="brand__word">Rippa <small>CAR DETAILING</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#bays">Services</a>
+      <a href="#gallery">Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#book" class="btn btn--gloss btn--sm" data-magnetic><span class="btn__dot"></span>Book now</a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#bays">Services</a><a href="#gallery">Work</a><a href="#reviews">Reviews</a><a href="#book">Book</a><a href="#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__media" data-hero-media>
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="media/hero-poster.webp" aria-hidden="true">
+          <source src="media/hero.av1.mp4" type='video/mp4; codecs="av01.0.04M.10"' />
+          <source src="media/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__shade"></div>
+        <div class="hero__scan pattern-lines"></div>
+      </div>
+
+      <div class="hero__content wrap">
+        <p class="eyebrow mono hero__eyebrow"><span class="pulse"></span>Melbourne · We come to you</p>
+        <h1 class="hero__title display" data-split>
+          <span class="line">Midnight <span class="tint">gloss</span>,</span>
+          <span class="line line--fade">finished by <em class="script">hand.</em></span>
+        </h1>
+        <div class="hero__row">
+          <p class="hero__lede">Paint correction, ceramic armour and cabin resets for cars that deserve better than a drive-through. Finished panel by panel, right where you’re parked.</p>
+          <div class="hero__ctas">
+            <a href="#book" class="btn btn--gloss" data-magnetic><span class="btn__dot"></span>Book now</a>
+            <a href="#bays" class="btn btn--ghost" data-magnetic>Explore the services<svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__steps wrap mono" aria-hidden="true">
+        <span class="hero__scroll">Scroll to shine</span>
+        <ol>
+          <li class="is-active"><b>01</b> Foam<i></i></li>
+          <li><b>02</b> Rinse<i></i></li>
+          <li><b>03</b> Correct<i></i></li>
+          <li><b>04</b> Coat<i></i></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto pattern-dots">
+      <div class="wrap">
+        <p class="eyebrow mono">The Rippa standard</p>
+        <h2 class="manifesto__text display" data-scrub-words>
+          Dirt is temporary. <span class="accent">Shine</span> is a decision we make on every panel, every visit.
+        </h2>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span>Hand wash</span><i></i><span class="outline">Interior detail</span><i></i><span>Full detail</span><i></i><span class="outline">Paint correction</span><i></i><span>Ceramic coating</span><i></i><span class="outline">Headlight restoration</span><i></i><span>Window tinting</span><i></i>
+      </div>
+    </div>
+
+    <!-- STANDARD / SHOWCASE -->
+    <!-- SERVICE BAYS -->
+    <section class="bays" id="bays">
+      <div class="bays__bg" aria-hidden="true">
+        <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+        <div class="bays__grid"></div>
+        <div class="grain"></div>
+      </div>
+
+      <div class="wrap bays__head">
+        <p class="eyebrow mono">What we do</p>
+        <h2 class="display h1" data-split><span class="line">Seven <span class="tint">services</span>,</span><span class="line line--fade">one <em class="script">standard.</em></span></h2>
+      </div>
+
+      <div class="bays__index mono" aria-hidden="true">
+        <span class="bays__index-cur">01</span><span class="bays__index-bar"><i></i></span><span>07</span>
+      </div>
+
+      <div class="wrap bays__list">
+        <!-- Bay 01 -->
+        <article class="bay" data-bay="01" data-fx="shine" id="bay-01">
+          <div class="bay__num" aria-hidden="true">01</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 01 / Wash · Shine · Protect</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 01</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Exterior<br /><span class="fade">Detail</span></h3>
+            <p class="bay__desc">Give your vehicle a fresh, clean and glossy finish.</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Thorough exterior hand wash</li>
+              <li>Wheel and tyre cleaning</li>
+              <li>Cleaning of exterior windows and mirrors</li>
+              <li>Tyre shine dressing</li>
+              <li>Quick interior vacuum to remove loose dirt and dust</li>
+              <li>Up to 2 months of ceramic protection for added gloss and paint protection</li>
+            </ul>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>3–4 h</dd></div>
+              <div><dt>pH</dt><dd>Neutral</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="exterior">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 02 -->
+        <article class="bay bay--flip" data-bay="02" data-fx="messages" id="bay-02">
+          <div class="bay__num" aria-hidden="true">02</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 02 / Deep clean · Glass · UV</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 02</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Interior<br /><span class="fade">Detail</span></h3>
+            <p class="bay__desc">Refresh your vehicle’s interior with a thorough deep clean.</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Deep cleaning of interior surfaces</li>
+              <li>Thorough cleaning of dashboard, centre console and door panels</li>
+              <li>Deep cleaning of seats, carpets and floor mats</li>
+              <li>Interior glass and window cleaning</li>
+              <li>Cleaning of hard-to-reach areas and interior crevices</li>
+              <li>UV protection for interior plastics and surfaces to help prevent fading and maintain their finish</li>
+            </ul>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>2–3 h</dd></div>
+              <div><dt>Finish</dt><dd>OEM matte</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="interior">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 03 -->
+        <article class="bay" data-bay="03" data-fx="crowd" id="bay-03">
+          <div class="bay__num" aria-hidden="true">03</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 03 / Inside · Outside · Complete</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 03</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Full<br /><span class="fade">Detail</span><span class="bay__sub">Interior &amp; Exterior</span></h3>
+            <p class="bay__desc">The complete detailing experience for your vehicle, inside and out. Includes everything in our Interior Detail and Exterior Detail packages, plus:</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Complete interior cleaning and UV protection</li>
+              <li>Thorough exterior wash and wheel cleaning</li>
+              <li>Exterior ceramic protection for enhanced gloss and water repellency</li>
+              <li>Complete interior and exterior refresh</li>
+            </ul>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>5–7 h</dd></div>
+              <div><dt>Covers</dt><dd>Inside &amp; out</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="full">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 04 -->
+        <article class="bay bay--flip" data-bay="04" data-fx="polish" id="bay-04">
+          <div class="bay__num" aria-hidden="true">04</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 04 / Prep · Correct · Refine</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 04</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Paint<br /><span class="fade">Correction</span><span class="bay__sub">&amp; Machine Polishing</span></h3>
+            <p class="bay__desc">Restore your vehicle’s paintwork and bring back its original shine.</p>
+            <div class="bay__groups">
+              <h4 class="bay__group mono">Preparation &amp; Decontamination</h4>
+              <ul class="bay__inc">
+              <li>Iron contamination removal</li>
+              <li>Clay bar treatment</li>
+              <li>Paint decontamination</li>
+              <li>Removal of bonded surface contaminants</li>
+              </ul>
+              <h4 class="bay__group mono">One-Step Paint Correction</h4>
+              <ul class="bay__inc">
+              <li>Machine polishing to enhance gloss and clarity</li>
+              <li>Reduction of light scratches, swirl marks and minor paint imperfections</li>
+              <li>Improved paint finish and reflection</li>
+              </ul>
+              <h4 class="bay__group mono">Two-Step Paint Correction</h4>
+              <ul class="bay__inc">
+              <li>Advanced two-stage machine polishing</li>
+              <li>More intensive correction for deeper scratches and heavier swirl marks</li>
+              <li>Enhanced paint clarity, depth and gloss</li>
+              </ul>
+              <p class="bay__note">Two-step paint correction has an additional charge. Ask us for a quote.</p>
+            </div>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>From 1 day</dd></div>
+              <div><dt>Stages</dt><dd>One or two</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="correction">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 05 -->
+        <article class="bay" data-bay="05" data-fx="sparkle" id="bay-05">
+          <div class="bay__num" aria-hidden="true">05</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <span class="bay__badge mono">9H · SiO₂</span>
+            <figcaption class="mono">Service 05 / Correct · Coat · Cure</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 05</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Ceramic<br /><span class="fade">Coating</span></h3>
+            <p class="bay__desc">Give your vehicle long-lasting protection and an exceptional glossy finish. Includes everything in our Paint Correction &amp; Machine Polishing service, plus:</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Professional ceramic coating application</li>
+              <li>Enhanced paint gloss and depth</li>
+              <li>Hydrophobic protection to repel water and contaminants</li>
+              <li>Improved resistance to environmental contaminants</li>
+              <li>Easier maintenance and cleaning</li>
+              <li>Long-lasting paint protection</li>
+            </ul>
+            <dl class="bay__spec mono bay__spec--3">
+              <div><dt>Time</dt><dd>1–2 days</dd></div>
+              <div><dt>Hardness</dt><dd>9H</dd></div>
+              <div><dt>Lasts</dt><dd>Up to 7 yrs</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="ceramic">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 06 -->
+        <article class="bay bay--flip" data-bay="06" data-fx="night" id="bay-06">
+          <div class="bay__num" aria-hidden="true">06</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 06 / Sand · Polish · Seal</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 06</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Headlight<br /><span class="fade">Restoration</span></h3>
+            <p class="bay__desc">Cloudy, yellowed lenses are wet-sanded back to clear, machine-polished and sealed against UV. You get a brighter, wider beam at night and a front end that looks years younger.</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Wet sanding</li>
+              <li>Machine polish</li>
+              <li>UV sealant</li>
+              <li>Beam check</li>
+            </ul>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>1–2 h</dd></div>
+              <div><dt>Protection</dt><dd>UV sealed</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="headlights">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Bay 07 -->
+        <article class="bay" data-bay="07" data-fx="tint" id="bay-07">
+          <div class="bay__num" aria-hidden="true">07</div>
+          <figure class="bay__media" data-cursor="Book this">
+            <div class="bay__img"><div class="bay__ground" aria-hidden="true"></div></div>
+            <span class="bay__sheen"></span>
+            <figcaption class="mono">Service 07 / Measure · Fit · Finish</figcaption>
+          </figure>
+          <div class="bay__body">
+            <p class="bay__kicker mono"><span>Service 07</span><span class="bay__rule"></span><span>Price on request</span></p>
+            <h3 class="bay__title display">Window<br /><span class="fade">Tinting</span></h3>
+            <p class="bay__desc">Enhance your vehicle’s appearance, comfort and privacy with professional window tinting.</p>
+            <ul class="bay__inc" aria-label="Included">
+              <li>Premium-quality window film</li>
+              <li>Reduced heat and glare inside the vehicle</li>
+              <li>UV protection to help protect your interior</li>
+              <li>Improved privacy and driving comfort</li>
+              <li>Sleek, clean and stylish finish</li>
+            </ul>
+            <dl class="bay__spec mono">
+              <div><dt>Time</dt><dd>2–4 h</dd></div>
+              <div><dt>Film</dt><dd>Premium</dd></div>
+            </dl>
+            <a href="#book-form" class="bay__link" data-bay-pick="tint">Book this service <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Scroll-driven road: drawn by initRoad() in script.js -->
+        <div class="road" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY (horizontal pinned) -->
+    <section class="gallery" id="gallery" data-ring>
+      <div class="gallery__sticky">
+        <div class="wrap gallery__head">
+          <p class="eyebrow mono">Recent work · Melbourne</p>
+          <h2 class="display h1"><span class="tint">Fresh</span> off the <em class="script">floor.</em></h2>
+        </div>
+        <div class="ring" role="region" aria-label="Recent work gallery, turning slowly. Hover to pause, or open all photos below.">
+          <div class="ring__stage">
+            <div class="ring__track">
+            <figure class="ring__card" data-title="Paint correction" data-meta="Two-stage · Toorak"><img class="ring__color" src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Detailer machine-polishing a bonnet" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Snow foam pre-wash" data-meta="Exterior · Hawthorn"><img class="ring__color" src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Black car covered in thick snow foam" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Ceramic armour" data-meta="5-year coat · South Yarra"><img class="ring__color" src="https://images.unsplash.com/photo-1554294314-80a5fb7e6bd5?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1554294314-80a5fb7e6bd5?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1554294314-80a5fb7e6bd5?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Black Mercedes-Benz with a mirror finish" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Exterior restore" data-meta="Foam &amp; decon · Richmond"><img class="ring__color" src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Grey car covered in white snow foam" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Hydrophobic finish" data-meta="Ceramic top-up · Prahran"><img class="ring__color" src="https://images.unsplash.com/photo-1550565076-b2371ea1a324?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1550565076-b2371ea1a324?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1550565076-b2371ea1a324?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Water beading on the glossy black paint of a coated car" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Wheels &amp; tyres" data-meta="Exterior detail · Brighton"><img class="ring__color" src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Gloved hand brushing a tyre sidewall" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Interior reset" data-meta="Classic restore · Kew"><img class="ring__color" src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Detailer cleaning a classic car dashboard" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Cabin detail" data-meta="Steam &amp; leather · Fitzroy"><img class="ring__color" src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Car interior after a full detail" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Showroom finish" data-meta="Correction + coat · St Kilda"><img class="ring__color" src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Black car photographed in moody monochrome" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            <figure class="ring__card" data-title="Wheel detail" data-meta="Barrels &amp; faces · Carlton"><img class="ring__color" src="https://images.unsplash.com/photo-1760317890322-364a810cd4da?auto=format&fit=crop&w=640&h=860&q=75" srcset="https://images.unsplash.com/photo-1760317890322-364a810cd4da?auto=format&fit=crop&w=440&h=591&q=75 440w, https://images.unsplash.com/photo-1760317890322-364a810cd4da?auto=format&fit=crop&w=640&h=860&q=75 640w" sizes="(max-width: 760px) 46vw, min(22vw, 320px)" width="640" height="860" alt="Close-up of a detailed alloy wheel" crossorigin="anonymous" decoding="async" fetchpriority="low" /><canvas class="ring__tone" aria-hidden="true"></canvas></figure>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__more"><button type="button" class="btn btn--ghost" data-ring-open>View all photos <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+        <div class="wrap gallery__foot">
+          <p class="ring__cap mono" aria-live="polite"><b>Paint correction</b> <span>Two-stage · Toorak</span></p>
+          <div class="ring__count mono" aria-hidden="true"><span class="ring__idx">01</span><i><b></b></i><span>10</span></div>
+          <a href="#book" class="btn btn--gloss" data-magnetic><span class="btn__dot"></span>Your car next? Book now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews pattern-dots" id="reviews">
+      <div class="wrap reviews__head">
+        <div>
+          <p class="eyebrow mono">Reviews</p>
+          <h2 class="display h1"><span class="fade">Heard around</span> <em class="script">Melbourne.</em></h2>
+        </div>
+        <div class="rating">
+          <div class="rating__score display">4.9</div>
+          <div>
+            <div class="stars" role="img" aria-label="4.9 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <p class="mono">From 180+ Google reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__rows">
+        <div class="reviews__row" data-review-row="left">
+          <blockquote class="review"><p>"Walked out to my M3 and genuinely didn't recognise it. The swirls from years of car washes are just gone."</p><footer><span class="avatar">JM</span><span><b>James M.</b><small class="mono">Ceramic Coating · Hawthorn</small></span></footer></blockquote>
+          <blockquote class="review"><p>"Two kids and a dog had destroyed the back seats. Now it smells like a new car. Worth every cent."</p><footer><span class="avatar">PR</span><span><b>Priya R.</b><small class="mono">Interior Detail · Glen Waverley</small></span></footer></blockquote>
+          <blockquote class="review"><p>"They sent photos at every stage and explained the paint readings. Never had that from a detailer before."</p><footer><span class="avatar">TK</span><span><b>Tom K.</b><small class="mono">Paint Correction · Brunswick</small></span></footer></blockquote>
+          <blockquote class="review"><p>"The calipers look like they came off the showroom floor. Brake dust now just rinses straight off."</p><footer><span class="avatar">AL</span><span><b>Alicia L.</b><small class="mono">Exterior Detail · Doncaster</small></span></footer></blockquote>
+        </div>
+        <div class="reviews__row" data-review-row="right">
+          <blockquote class="review"><p>"Booked the coating before winter. Six months on and the rain still beads off like the first week."</p><footer><span class="avatar">DS</span><span><b>Daniel S.</b><small class="mono">Ceramic Coating · Footscray</small></span></footer></blockquote>
+          <blockquote class="review"><p>"Easy booking, on time, and the finish is honestly better than when I bought it. My go-to now."</p><footer><span class="avatar">MC</span><span><b>Mei C.</b><small class="mono">Full Detail · Box Hill</small></span></footer></blockquote>
+          <blockquote class="review"><p>"Black paint is unforgiving. Rippa nailed it, no holograms, just deep, wet-looking gloss."</p><footer><span class="avatar">RB</span><span><b>Ryan B.</b><small class="mono">Paint Correction · Essendon</small></span></footer></blockquote>
+          <blockquote class="review"><p>"Friendly team who clearly care. They even found a stone chip and touched it up before coating."</p><footer><span class="avatar">SN</span><span><b>Sophie N.</b><small class="mono">Ceramic Coating · Elwood</small></span></footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="book pattern-topo" id="book">
+      <div class="wrap">
+        <header class="pk__head">
+          <div>
+            <p class="eyebrow mono">Packages</p>
+            <h2 class="display h1" data-split><span class="line line--fade">Choose the level of care</span><span class="line">your vehicle <em class="script">needs.</em></span></h2>
+          </div>
+          <p class="pk__lede reveal-up">Pick your vehicle and the care it needs, and we’ll confirm the price. Heavy pet hair, staining and other condition work are quoted separately.</p>
+        </header>
+
+        <div class="pk" data-pk>
+          <!-- Vehicle stage -->
+          <div class="pk__stage" data-pk-stage>
+            <div class="pk__meta">
+              <div>
+                <p class="mono pk__class">Vehicle class <span data-pk-idx>01</span> / 03</p>
+                <p class="pk__desc" data-pk-desc>Coupes, sedans and hatchbacks</p>
+              </div>
+              <p class="pk__live"><i></i>Quoted for your vehicle</p>
+            </div>
+            <div class="pk__word" aria-hidden="true" data-pk-word>Sedan</div>
+            <div class="pk__cars">
+              <img class="pk__car is-on" data-car="sedan" src="https://images.unsplash.com/photo-1750380328422-fbe02f196300?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1750380328422-fbe02f196300?auto=format&fit=crop&w=1050&q=80 1050w, https://images.unsplash.com/photo-1750380328422-fbe02f196300?auto=format&fit=crop&w=1400&q=80 1400w" sizes="(max-width: 1100px) 92vw, 700px" alt="Black luxury sedan in a dark studio" loading="lazy" />
+              <img class="pk__car pk__car--cut" data-car="suv" src="media/hero-car-800.webp" width="800" height="800" alt="Black 4x4 SUV" loading="lazy" />
+              <img class="pk__car" data-car="large" src="https://images.unsplash.com/photo-1760713170685-b67abc3be5ad?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1760713170685-b67abc3be5ad?auto=format&fit=crop&w=1050&q=80 1050w, https://images.unsplash.com/photo-1760713170685-b67abc3be5ad?auto=format&fit=crop&w=1400&q=80 1400w" sizes="(max-width: 1100px) 92vw, 700px" alt="Seven-seat SUV under a studio spotlight" loading="lazy" />
+            </div>
+            <div class="pk__sweep" aria-hidden="true"></div>
+            <div class="pk__switch" role="radiogroup" aria-label="Vehicle class" data-pk-switch>
+              <span class="pk__ind" aria-hidden="true"></span>
+              <button type="button" role="radio" aria-checked="true" data-vehicle="sedan"><span class="pk__thumb"><img src="https://images.unsplash.com/photo-1750380328422-fbe02f196300?auto=format&fit=crop&w=240&h=140&q=70" alt="" width="62" height="38" loading="lazy" /></span><span>Sedan</span></button>
+              <button type="button" role="radio" aria-checked="false" tabindex="-1" data-vehicle="suv"><span class="pk__thumb pk__thumb--cut"><img src="media/hero-car-200.webp" alt="" width="62" height="38" loading="lazy" /></span><span>SUV</span></button>
+              <button type="button" role="radio" aria-checked="false" tabindex="-1" data-vehicle="large"><span class="pk__thumb"><img src="https://images.unsplash.com/photo-1760713170685-b67abc3be5ad?auto=format&fit=crop&w=240&h=140&q=70" alt="" width="62" height="38" loading="lazy" /></span><span>Large</span></button>
+            </div>
+          </div>
+
+          <!-- Package list -->
+          <div class="pk__list">
+            <p class="pk__for"><span class="mono">Packages for your</span> <b data-pk-name>Sedan</b></p>
+
+            <article class="pkg is-open" data-pkg="exterior">
+              <button type="button" class="pkg__head" aria-expanded="true" aria-controls="pkg-exterior">
+                <span class="pkg__radio" aria-hidden="true"></span>
+                <span class="pkg__title"><b>Exterior Detail</b><small>A fresh, clean and glossy finish.</small></span>
+                <span class="pkg__price pkg__price--quote"><b>On request</b></span>
+              </button>
+              <div class="pkg__body" id="pkg-exterior"><div class="pkg__inner">
+                <ul class="pkg__feat">
+                  <li class="yes">Thorough exterior hand wash</li>
+                  <li class="yes">Wheel and tyre cleaning</li>
+                  <li class="yes">Cleaning of exterior windows and mirrors</li>
+                  <li class="yes">Tyre shine dressing</li>
+                  <li class="yes">Quick interior vacuum to remove loose dirt and dust</li>
+                  <li class="yes">Up to 2 months of ceramic protection for added gloss and paint protection</li>
+                </ul>
+                <button type="button" class="pkg__cta" data-pkg-choose>Choose Exterior Detail</button>
+              </div></div>
+            </article>
+
+            <article class="pkg" data-pkg="interior">
+              <button type="button" class="pkg__head" aria-expanded="false" aria-controls="pkg-interior">
+                <span class="pkg__radio" aria-hidden="true"></span>
+                <span class="pkg__title"><b>Interior Detail</b><small>A thorough deep clean of the cabin.</small></span>
+                <span class="pkg__price pkg__price--quote"><b>On request</b></span>
+              </button>
+              <div class="pkg__body" id="pkg-interior"><div class="pkg__inner">
+                <ul class="pkg__feat">
+                  <li class="yes">Deep cleaning of interior surfaces</li>
+                  <li class="yes">Thorough cleaning of dashboard, centre console and door panels</li>
+                  <li class="yes">Deep cleaning of seats, carpets and floor mats</li>
+                  <li class="yes">Interior glass and window cleaning</li>
+                  <li class="yes">Cleaning of hard-to-reach areas and interior crevices</li>
+                  <li class="yes">UV protection for interior plastics and surfaces to help prevent fading and maintain their finish</li>
+                </ul>
+                <button type="button" class="pkg__cta" data-pkg-choose>Choose Interior Detail</button>
+              </div></div>
+            </article>
+
+            <article class="pkg" data-pkg="full">
+              <button type="button" class="pkg__head" aria-expanded="false" aria-controls="pkg-full">
+                <span class="pkg__radio" aria-hidden="true"></span>
+                <span class="pkg__title"><b>Full Detail <span class="pkg__badge"><i></i>Recommended</span></b><small>The complete experience, inside and out.</small></span>
+                <span class="pkg__price pkg__price--quote"><b>On request</b></span>
+              </button>
+              <div class="pkg__body" id="pkg-full"><div class="pkg__inner">
+                <ul class="pkg__feat">
+                  <li class="yes">Everything in Interior Detail and Exterior Detail</li>
+                  <li class="yes">Complete interior cleaning and UV protection</li>
+                  <li class="yes">Thorough exterior wash and wheel cleaning</li>
+                  <li class="yes">Exterior ceramic protection for enhanced gloss and water repellency</li>
+                  <li class="yes">Complete interior and exterior refresh</li>
+                </ul>
+                <button type="button" class="pkg__cta pkg__cta--gloss" data-pkg-choose>Choose Full Detail</button>
+              </div></div>
+            </article>
+
+            <!-- No prices yet: see README to add them -->
+            <p class="pk__note">The price depends on your vehicle and its condition. We confirm the final scope and price before any work begins.</p>
+            <a class="pk__compare" href="#bays">Compare the services <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap book__grid" id="book-form">
+        <div class="book__intro">
+          <p class="eyebrow mono">Appointments</p>
+          <h2 class="display h2">Lock in <span class="fade">your</span> <em class="script">slot.</em></h2>
+          <p>Six small steps, about a minute. We confirm within two hours during working hours, and no payment is needed to request.</p>
+          <ol class="bk__list" data-bk-list aria-label="Your booking so far">
+            <li><button type="button" disabled><i class="bk__num mono"><span>1</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Your car</span><span class="bk__val" data-bk-val></span></button></li>
+            <li><button type="button" disabled><i class="bk__num mono"><span>2</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Package</span><span class="bk__val" data-bk-val></span></button></li>
+            <li><button type="button" disabled><i class="bk__num mono"><span>3</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Extra services</span><span class="bk__val" data-bk-val></span></button></li>
+            <li><button type="button" disabled><i class="bk__num mono"><span>4</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Small add-ons</span><span class="bk__val" data-bk-val></span></button></li>
+            <li><button type="button" disabled><i class="bk__num mono"><span>5</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Date &amp; time</span><span class="bk__val" data-bk-val></span></button></li>
+            <li><button type="button" disabled><i class="bk__num mono"><span>6</span><svg><use href="#i-check"/></svg></i><span class="bk__name">Your details</span><span class="bk__val" data-bk-val></span></button></li>
+          </ol>
+        </div>
+
+        <form class="form bk" novalidate data-form>
+          <div class="bk__bar" data-bk-bar aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="bk__stage" data-bk-stage>
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 1 of 6</span> What do you drive?</legend>
+            <div class="choices choices--cars">
+              <label class="choice choice--car"><input type="radio" name="vehicle" value="sedan" checked /><span class="choice__art" data-bk-car="sedan" aria-hidden="true"></span><span class="choice__txt"><b>Sedan</b><small>Coupes, sedans and hatchbacks</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="choice choice--car"><input type="radio" name="vehicle" value="suv" /><span class="choice__art" data-bk-car="suv" aria-hidden="true"></span><span class="choice__txt"><b>SUV</b><small>Compact to mid-size SUVs and 4x4s</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="choice choice--car"><input type="radio" name="vehicle" value="large" /><span class="choice__art" data-bk-car="large" aria-hidden="true"></span><span class="choice__txt"><b>Large</b><small>7-seaters, people movers and utes</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 2 of 6</span> Choose your package</legend>
+            <div class="choices">
+              <label class="choice choice--pkg"><input type="radio" name="package" value="exterior" checked /><span class="choice__txt"><b>Exterior Detail</b><small>A fresh, clean and glossy finish.</small></span><span class="choice__price mono">price on request</span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="choice choice--pkg"><input type="radio" name="package" value="interior" /><span class="choice__txt"><b>Interior Detail</b><small>A thorough deep clean of the cabin.</small></span><span class="choice__price mono">price on request</span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="choice choice--pkg"><input type="radio" name="package" value="full" /><span class="choice__txt"><b>Full Detail <em class="choice__badge">Recommended</em></b><small>The complete experience, inside and out.</small></span><span class="choice__price mono">price on request</span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="choice choice--pkg"><input type="radio" name="package" value="none" /><span class="choice__txt"><b>No package</b><small>Just one or more of the other services, picked next.</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 3 of 6</span> Add any extra services?</legend>
+            <p class="bk__hint" data-bk-extras>Totally optional. Pick as many as you like, or skip this step.</p>
+            <div class="opts opts--grid">
+              <label class="opt"><input type="checkbox" name="service" value="correction" /><span><b>Paint Correction &amp; Polishing</b><small class="mono">Service 04 · one or two step</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="service" value="ceramic" /><span><b>Ceramic Coating</b><small class="mono">Service 05 · includes paint correction</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="service" value="headlights" /><span><b>Headlight Restoration</b><small class="mono">Service 06 · price on request</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="service" value="tint" /><span><b>Window Tinting</b><small class="mono">Service 07 · price on request</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+            </div>
+            <p class="form__error" id="err-service" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 4 of 6</span> Any small add-ons?</legend>
+            <p class="bk__hint">Optional extras for the spots that need more. We’ll confirm the price with your booking.</p>
+            <div class="opts opts--grid opts--addons">
+              <label class="opt"><input type="checkbox" name="addon" value="engine-bay" /><span><b>Engine Bay Detailing</b><small>Degreased, cleaned and dressed</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="addon" value="carpet-steam" /><span><b>Deep Carpet Steam Cleaning &amp; Seat Extraction</b><small>Lifts stains from carpets and fabric seats</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="addon" value="paint-decon" /><span><b>Paint Decontamination</b><small>Clay bar and iron removal</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="addon" value="water-spots" /><span><b>Glass Water Spot Removal</b><small>Clears mineral marks from the glass</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+              <label class="opt"><input type="checkbox" name="addon" value="pet-hair" /><span><b>Pet Hair Removal</b><small>Out of seats, carpets and the boot</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 5 of 6</span> Pick a date &amp; time</legend>
+            <input type="hidden" id="f-date" name="date" />
+            <div class="when">
+              <div class="cal" data-cal>
+                <div class="cal__head">
+                  <button type="button" class="cal__nav cal__nav--prev" data-cal-prev aria-label="Previous month"><svg class="ico"><use href="#i-arrow"/></svg></button>
+                  <p class="cal__month" data-cal-month aria-live="polite"></p>
+                  <button type="button" class="cal__nav" data-cal-next aria-label="Next month"><svg class="ico"><use href="#i-arrow"/></svg></button>
+                </div>
+                <div class="cal__week mono" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+                <div class="cal__grid" data-cal-grid role="group" aria-label="Choose a day"></div>
+                <p class="form__error" id="err-date" role="alert"></p>
+              </div>
+              <div class="times" data-times>
+                <p class="times__label" id="lbl-time" data-times-label>Choose a day to see the times.</p>
+                <div class="choices times__list" role="radiogroup" aria-labelledby="lbl-time" data-times-list hidden>
+                  <label class="choice choice--time"><input type="radio" name="time" value="morning" /><span class="choice__txt"><b>Morning</b><small class="mono">8–11 am</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+                  <label class="choice choice--time"><input type="radio" name="time" value="midday" /><span class="choice__txt"><b>Midday</b><small class="mono">11 am–2 pm</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+                  <label class="choice choice--time"><input type="radio" name="time" value="afternoon" /><span class="choice__txt"><b>Afternoon</b><small class="mono">2–5 pm</small></span><svg class="opt__tick"><use href="#i-check"/></svg></label>
+                </div>
+                <p class="form__error" id="err-time" role="alert"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__step">
+            <legend tabindex="-1"><span class="mono">Step 6 of 6</span> Last one: your details</legend>
+            <div class="form__row">
+              <div class="field"><label for="f-name">Name <abbr title="required">*</abbr></label><input id="f-name" name="name" autocomplete="name" required aria-describedby="err-name" /><p class="form__error" id="err-name" role="alert"></p></div>
+              <div class="field"><label for="f-phone">Phone <abbr title="required">*</abbr></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="04xx xxx xxx" aria-describedby="err-phone" /><p class="form__error" id="err-phone" role="alert"></p></div>
+            </div>
+            <div class="form__row">
+              <div class="field"><label for="f-email">Email <abbr title="required">*</abbr></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="err-email" /><p class="form__error" id="err-email" role="alert"></p></div>
+              <div class="field"><label for="f-car">Car (make &amp; model)</label><input id="f-car" name="car" placeholder="e.g. Audi RS3, black" /></div>
+            </div>
+            <div class="field"><label for="f-address">Where is the car? <abbr title="required">*</abbr></label><input id="f-address" name="address" autocomplete="street-address" required placeholder="Street address and suburb" aria-describedby="err-address" /><p class="form__error" id="err-address" role="alert"></p></div>
+            <div class="field"><label for="f-msg">Anything we should know?</label><textarea id="f-msg" name="message" rows="3" placeholder="Parking, gate codes, stone chips, pet hair..."></textarea></div>
+          </fieldset>
+          </div>
+
+          <div class="bk__nav" data-bk-nav>
+            <button type="button" class="btn btn--ghost bk__back" data-bk-back hidden><svg class="ico"><use href="#i-arrow"/></svg>Back</button>
+            <button type="button" class="btn btn--gloss bk__next" data-bk-next><span class="btn__label">Continue</span></button>
+            <button type="submit" class="btn btn--gloss bk__next" data-bk-submit><span class="btn__dot"></span><span class="btn__label">Request appointment</span></button>
+          </div>
+          <div class="form__success" data-bk-done hidden>
+            <div class="done__scene" data-bk-scene aria-hidden="true"></div>
+            <h3 class="display done__title" tabindex="-1">You’re all set, <em class="script" data-done-name></em></h3>
+            <p><span data-done-line></span></p>
+            <ul class="done__tags mono" data-done-tags aria-label="Your request"></ul>
+            <button type="button" class="done__again" data-bk-again>Book another car</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow mono">Mobile detailing</p>
+          <h2 class="display h2"><span class="fade">We come</span> <em class="script">to you.</em></h2>
+          <ul class="contact__list">
+            <!-- PLACEHOLDER business details: replace with real ones -->
+            <li><svg class="ico"><use href="#i-pin"/></svg><div><small class="mono">Where</small><span>At your home or work,<br />across Greater Melbourne</span></div></li>
+            <li><svg class="ico"><use href="#i-phone"/></svg><div><small class="mono">Call</small><a href="tel:+61390000000">(03) 9000 0000</a></div></li>
+            <li><svg class="ico"><use href="#i-mail"/></svg><div><small class="mono">Email</small><a href="mailto:hello@rippadetailing.com.au">hello@rippadetailing.com.au</a></div></li>
+            <li><svg class="ico"><use href="#i-clock"/></svg><div><small class="mono">Hours</small>
+              <table class="hours"><tbody>
+                <tr><th>Mon</th><td>Closed</td></tr>
+                <tr><th>Tue – Fri</th><td>8:00 – 18:00</td></tr>
+                <tr><th>Sat</th><td>8:00 – 16:00</td></tr>
+                <tr><th>Sun</th><td>9:00 – 14:00</td></tr>
+              </tbody></table></div></li>
+          </ul>
+        </div>
+        <div class="contact__map">
+          <svg class="amap" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of Greater Melbourne, the area we travel to">
+            <defs>
+              <radialGradient id="amGlow" gradientUnits="userSpaceOnUse" cx="296" cy="223" r="330"><stop offset="0" stop-color="#fe2e4b" stop-opacity=".5"/><stop offset=".45" stop-color="#fe2e4b" stop-opacity=".2"/><stop offset="1" stop-color="#fe2e4b" stop-opacity=".05"/></radialGradient>
+              <linearGradient id="amSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c0f"/><stop offset="1" stop-color="#040506"/></linearGradient>
+            </defs>
+            <rect width="600" height="600" fill="#131314"/>
+            <path d="M32 133 C41.0 100.6 90.6 67.3 116 53 C141.4 38.7 180.0 35.9 210 33 C240.0 30.1 292.9 26.3 326 33 C359.1 39.7 411.9 61.9 442 80 C472.1 98.1 519.7 131.4 537 160 C554.3 188.6 555.6 245.7 563 280 C570.4 314.3 597.3 374.3 589 400 C580.7 425.7 529.0 446.6 505 460 C481.0 473.4 437.6 475.9 421 494 C404.4 512.1 407.0 566.1 389 587 C371.0 607.9 326.6 640.0 295 640 C263.4 640.0 168.9 619.3 168 587 C167.1 554.7 298.0 444.4 289 414 C280.0 383.6 138.7 393.1 105 374 C71.3 354.9 63.4 314.4 53 280 C42.6 245.6 23.0 165.4 32 133 Z" fill="url(#amGlow)" stroke="#ff6b80" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="2 6" stroke-linecap="round"/>
+            <g fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1.6"><path d="M296 223 C304.9 229.3 339.4 251.1 358 267 C376.6 282.9 406.6 319.7 426 334 C445.4 348.3 473.7 358.4 494 367 C514.3 375.6 540.9 386.4 568 394 C595.1 401.6 667.4 416.3 684 420"/><path d="M296 223 C302.6 220.7 328.0 208.4 342 207 C356.0 205.6 380.4 210.7 394 213 C407.6 215.3 432.4 213.4 437 223 C441.6 232.6 429.0 262.3 426 280 C423.0 297.7 419.7 325.0 416 347 C412.3 369.0 408.3 410.1 400 434 C391.7 457.9 371.6 494.0 358 514 C344.4 534.0 312.6 565.4 305 574"/><path d="M296 223 C287.6 224.4 253.0 227.7 237 233 C221.0 238.3 198.3 253.3 184 260 C169.7 266.7 155.7 267.6 137 280 C118.3 292.4 75.6 329.9 53 347 C30.4 364.1 -10.4 392.4 -21 400"/><path d="M296 223 C283.7 219.7 229.7 207.1 210 200 C190.3 192.9 174.4 181.6 158 173 C141.6 164.4 117.6 147.6 95 140 C72.4 132.4 28.6 128.6 0 120 C-28.6 111.4 -90.0 85.7 -105 80"/><path d="M296 223 C291.3 215.0 273.0 179.9 263 167 C253.0 154.1 238.7 147.3 226 133 C213.3 118.7 191.3 88.9 174 67 C156.7 45.1 114.9 -7.6 105 -20"/><path d="M296 223 C295.9 214.0 296.0 180.4 295 160 C294.0 139.6 289.9 110.4 289 80 C288.1 49.6 289.0 -34.0 289 -53"/><path d="M205 240 C205.0 230.4 199.0 187.3 205 173 C211.0 158.7 229.7 146.6 247 140 C264.3 133.4 308.7 125.1 326 127 C343.3 128.9 358.3 140.7 368 153 C377.7 165.3 390.3 204.4 394 213"/><path d="M437 223 C446.0 217.9 472.3 195.0 500 187 C527.7 179.0 612.3 169.9 631 167"/></g>
+            <g fill="url(#amSea)" stroke="#fff" stroke-opacity=".3" stroke-width="1.2"><path d="M-21 414 C-14.3 407.9 14.0 405.0 26 404 C38.0 403.0 51.7 412.3 63 407 C74.3 401.7 92.1 377.4 105 367 C117.9 356.6 138.0 344.0 153 334 C168.0 324.0 199.6 307.1 210 297 C220.4 286.9 218.4 268.3 226 263 C233.6 257.7 255.4 262.9 263 260 C270.6 257.1 273.7 243.4 279 243 C284.3 242.6 295.9 250.7 300 257 C304.1 263.3 303.6 275.1 308 287 C312.4 298.9 323.6 330.4 331 340 C338.4 349.6 353.1 345.9 360 354 C366.9 362.1 376.3 384.1 379 397 C381.7 409.9 382.0 434.4 379 444 C376.0 453.6 364.4 457.4 358 464 C351.6 470.6 340.0 480.0 334 490 C328.0 500.0 321.6 522.6 316 534 C310.4 545.4 302.6 562.9 295 570 C287.4 577.1 273.6 580.6 263 584 C252.4 587.4 233.0 595.4 221 594 C209.0 592.6 191.0 580.7 179 574 C167.0 567.3 142.7 554.1 137 547 C131.3 539.9 134.6 536.4 139 524 C143.4 511.6 169.0 474.9 168 460 C167.0 445.1 148.4 421.9 132 420 C115.6 418.1 74.9 443.1 53 447 C31.1 450.9 -10.4 451.7 -21 447 C-31.6 442.3 -27.7 420.1 -21 414 Z"/><path d="M421 747 C384.9 725.1 431.7 622.6 431 594 C430.3 565.4 413.7 560.4 416 547 C418.3 533.6 432.9 508.6 447 500 C461.1 491.4 496.1 485.0 515 487 C533.9 489.0 554.9 503.6 579 514 C603.1 524.4 669.0 526.7 684 560 C699.0 593.3 721.6 720.3 684 747 C646.4 773.7 457.1 768.9 421 747 Z"/><path d="M-105 560 C-93.0 533.3 -45.0 564.7 -21 560 C3.0 555.3 41.1 529.3 63 527 C84.9 524.7 115.4 535.9 132 544 C148.6 552.1 164.0 573.1 179 584 C194.0 594.9 225.0 596.7 237 620 C249.0 643.3 311.9 728.9 263 747 C214.1 765.1 -52.4 773.7 -105 747 C-157.6 720.3 -117.0 586.7 -105 560 Z"/></g>
+            <path d="M279 243 C281.3 240.7 289.7 228.4 295 227 C300.3 225.6 311.6 235.9 316 233 C320.4 230.1 320.9 213.6 326 207 C331.1 200.4 343.7 190.9 352 187 C360.3 183.1 372.7 182.0 384 180 C395.3 178.0 413.0 181.6 431 173 C449.0 164.4 481.4 128.6 510 120 C538.6 111.4 613.7 114.0 631 113" fill="none" stroke="#5c7180" stroke-opacity=".6" stroke-width="1.8"/>
+            <text class="amap__sea" x="232" y="400" text-anchor="middle">Port Phillip</text>
+            <g class="amap__town"><circle cx="95" cy="137" r="3.2"/><text x="104" y="140" text-anchor="start">Melton</text></g><g class="amap__town"><circle cx="137" cy="280" r="3.2"/><text x="128" y="284" text-anchor="end">Werribee</text></g><g class="amap__town"><circle cx="174" cy="67" r="3.2"/><text x="183" y="70" text-anchor="start">Sunbury</text></g><g class="amap__town"><circle cx="326" cy="107" r="3.2"/><text x="335" y="110" text-anchor="start">Epping</text></g><g class="amap__town"><circle cx="437" cy="223" r="3.2"/><text x="446" y="226" text-anchor="start">Ringwood</text></g><g class="amap__town"><circle cx="426" cy="334" r="3.2"/><text x="435" y="338" text-anchor="start">Dandenong</text></g><g class="amap__town"><circle cx="384" cy="444" r="3.2"/><text x="393" y="448" text-anchor="start">Frankston</text></g><g class="amap__town"><circle cx="339" cy="497" r="3.2"/><text x="348" y="500" text-anchor="start">Mornington</text></g><g class="amap__town"><circle cx="563" cy="394" r="3.2"/><text x="554" y="398" text-anchor="end">Pakenham</text></g>
+            <circle cx="296" cy="223" r="11" fill="#fe2e4b" fill-opacity=".3"/><circle cx="296" cy="223" r="5.5" fill="#fff" stroke="#fe2e4b" stroke-width="3"/>
+            <text class="amap__city" x="312" y="228">Melbourne</text>
+          </svg>
+          <div class="contact__map-tag mono"><span class="pulse"></span>Greater Melbourne</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta pattern-carbon">
+      <div class="wrap cta__inner">
+        <p class="eyebrow mono">Book now</p>
+        <h2 class="display h1" data-split><span class="line">Leave it <span class="tint">dirty</span>,</span><span class="line line--fade">find it <em class="script">glowing.</em></span></h2>
+        <a href="#book" class="btn btn--gloss btn--lg" data-magnetic><span class="btn__dot"></span>Book an appointment</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <div>
+        <a href="#top" class="brand" aria-label="Rippa Car Detailing, back to top">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#rp-mark" /></svg>
+          <span class="brand__word">Rippa <small>CAR DETAILING</small></span>
+        </a>
+        <p class="footer__blurb">Mobile car detailing across Greater Melbourne.</p>
+      </div>
+      <nav class="footer__col" aria-label="Footer"><small class="mono">Explore</small><a href="#bays">Services</a><a href="#gallery">Recent work</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+      <div class="footer__col"><small class="mono">Where</small><span>We come to you</span><span>Greater Melbourne</span><span>Tue – Sun</span></div>
+      <div class="footer__col"><small class="mono">Contact</small><a href="tel:+61390000000">(03) 9000 0000</a><a href="mailto:hello@rippadetailing.com.au">hello@rippadetailing.com.au</a><a href="#" aria-label="@rippa.detailing on Instagram" class="footer__social"><svg class="ico"><use href="#i-insta"/></svg>@rippa.detailing</a></div>
+    </div>
+    <div class="footer__giant display" aria-hidden="true" data-giant>Rippa</div>
+    <div class="wrap footer__base mono"><span>© 2026 Rippa Car Detailing · ABN 00 000 000 000</span><span>Melbourne, Australia</span></div>
+    <p class="wrap footer__credit mono"><a href="https://weblox.site" target="_blank" rel="noopener">Built by <svg viewBox="0 0 70 50" width="21" height="15" aria-hidden="true"><path fill="currentColor" d="M0 2.44L0 42.27C0 46.24 3.67 49.8 7.61 49.8L32.15 49.8C33.69 49.8 34.25 48.57 34.25 47.22L34.25 37.28C34.25 36.17 35.26 35.48 36.29 35.98C36.74 36.19 37.94 37.81 38.37 38.28C39.26 39.26 40.2 40.17 41.18 41.05C47.38 46.53 55.62 50 63.95 50L67.23 50C68.72 50 70 48.89 70 47.38L70 34.81C70 33.2 68.67 32.13 67.11 32.13L63.98 32.13C62.59 32.13 61.18 31.86 59.84 31.49C52.57 29.48 47.06 22.73 47.06 15.1L47.06 2.69C47.06 1.19 45.85 0 44.37 0L31.86 0C30.41 0 29.23 1.21 29.23 2.66L29.23 16.34C29.23 19.48 29.97 22.73 30.94 25.71C31.23 26.59 32.73 30 32.72 30.54C32.69 31.59 31.76 32.12 30.82 32.12L19.15 32.12C18.02 32.12 17.4 31.27 17.4 30.2L17.4 2.32C17.4 0.76 16.34 0 14.88 0L2.16 0C0.73 0 0 1.14 0 2.44ZM54.21 2.23L54.21 15.6C54.21 20.2 57.51 24.46 61.88 25.78C63.23 26.18 64.6 26.25 66 26.26C66.92 26.27 68.06 26.43 68.91 26C69.63 25.64 70 24.86 70 24.07L70 3.62C70 3.04 70.1 2.42 70 1.85C69.78 0.6 68.72 0 67.55 0L56.38 0C55.09 0 54.21 0.98 54.21 2.23Z"/></svg> <b>weblox</b></a></p>
+  </footer>
+
+  <!-- Secret 10% off: a sneaky detailer peeks in while the visitor fills in their details -->
+  <div class="sneak" data-sneak hidden>
+    <p class="sneak__bubble" role="status" aria-live="polite">Shh… don’t let them find out I gave it to you.</p>
+    <button type="button" class="sneak__guy" aria-label="Take the secret envelope">
+      <svg viewBox="0 0 240 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="skG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9a07c"/><stop offset="1" stop-color="#a86a4a"/></linearGradient>
+          <linearGradient id="hoodG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#222222"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+          <linearGradient id="capG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1e1e"/><stop offset="1" stop-color="#060606"/></linearGradient>
+          <linearGradient id="brimG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a72"/><stop offset="1" stop-color="#b3142d"/></linearGradient>
+          <linearGradient id="envG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f1"/><stop offset="1" stop-color="#e4dfd2"/></linearGradient>
+        </defs>
+        <!-- hood behind the head -->
+        <path d="M108 190 Q96 120 150 92 Q214 92 222 160 L226 205 Z" fill="url(#hoodG)"/>
+        <!-- body / hoodie -->
+        <path d="M84 300 Q80 236 112 206 Q140 184 182 184 L240 184 L240 300 Z" fill="url(#hoodG)"/>
+        <path d="M120 206 Q150 196 176 200" stroke="rgba(255,107,128,.18)" stroke-width="2" fill="none"/>
+        <path d="M150 206 L146 246 M162 206 L164 250" stroke="#fe2e4b" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="146" cy="249" r="3" fill="#fe2e4b"/><circle cx="164" cy="253" r="3" fill="#fe2e4b"/>
+        <!-- neck + head -->
+        <rect x="138" y="160" width="26" height="30" rx="10" fill="#b77b58"/>
+        <g class="sneak__head">
+          <ellipse cx="182" cy="134" rx="8" ry="11" fill="#b77b58"/>
+          <circle cx="152" cy="128" r="40" fill="url(#skG)"/>
+          <!-- eyes: the pupils glance left and right -->
+          <ellipse cx="134" cy="128" rx="8" ry="6.5" fill="#fff"/>
+          <ellipse cx="158" cy="128" rx="8" ry="6.5" fill="#fff"/>
+          <g class="sneak__pupils"><circle cx="132" cy="129" r="3.6" fill="#161616"/><circle cx="156" cy="129" r="3.6" fill="#161616"/><circle cx="131" cy="127.6" r="1.1" fill="#fff"/><circle cx="155" cy="127.6" r="1.1" fill="#fff"/></g>
+          <path d="M124 116 Q134 110 142 115" stroke="#3a2416" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+          <path d="M150 112 Q159 108 167 113" stroke="#3a2416" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+          <path d="M140 140 Q144 146 140 148" stroke="#8d5638" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="146" cy="156" rx="5" ry="3.4" fill="#6e3a26"/>
+          <!-- cap with a red brim and the R mark -->
+          <path d="M110 120 Q112 80 154 78 Q196 80 194 118 Q152 106 110 120 Z" fill="url(#capG)"/>
+          <path d="M114 116 Q86 114 72 124 Q96 130 120 122 Z" fill="url(#brimG)"/>
+          <use href="#rp-mark" x="136" y="85" width="24" height="24"/>
+        </g>
+        <!-- "shh" finger at the lips -->
+        <g class="sneak__shh">
+          <path d="M168 230 Q158 192 150 168" stroke="#181818" stroke-width="20" stroke-linecap="round" fill="none"/>
+          <rect x="140" y="140" width="9" height="26" rx="4.5" fill="url(#skG)"/>
+          <ellipse cx="149" cy="170" rx="10" ry="9" fill="url(#skG)"/>
+        </g>
+        <!-- arm reaching out with the envelope -->
+        <path d="M118 226 Q80 236 54 222" stroke="#181818" stroke-width="22" stroke-linecap="round" fill="none"/>
+        <g class="sneak__env">
+          <g transform="rotate(-12 30 208)">
+            <rect x="-6" y="184" width="74" height="50" rx="5" fill="url(#envG)" stroke="rgba(0,0,0,.18)"/>
+            <path d="M-6 188 L31 214 L68 188" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.6"/>
+            <circle cx="31" cy="213" r="8.5" fill="#e0203d"/><use href="#rp-glyph" x="25" y="207" width="12" height="12" color="#fff"/><circle cx="31" cy="213" r="8.5" fill="none" stroke="#ff5a72" stroke-width="1.2"/>
+          </g>
+          <ellipse cx="56" cy="222" rx="11" ry="10" fill="url(#skG)"/>
+        </g>
+      </svg>
+    </button>
+    <button type="button" class="sneak__x" aria-label="No thanks, hide the offer">×</button>
+  </div>
+
+  <div class="deal" data-deal hidden>
+    <div class="deal__scrim" data-deal-close></div>
+    <div class="deal__dialog" role="dialog" aria-modal="true" aria-labelledby="deal-title" aria-describedby="deal-desc">
+      <div class="deal__env">
+        <div class="deal__back"></div>
+        <div class="deal__letter">
+          <p class="mono deal__eyebrow">Between us</p>
+          <h2 class="display deal__title" id="deal-title">You’ve got <span class="tint">10%</span> <em class="script">off.</em></h2>
+          <p class="deal__desc" id="deal-desc">Taken off your quote, and added to this booking.</p>
+          <div class="deal__actions">
+            <button type="button" class="btn btn--gloss" data-deal-collect><span class="btn__dot"></span>Collect 10% off</button>
+            <button type="button" class="deal__later" data-deal-close>Maybe later</button>
+          </div>
+        </div>
+        <div class="deal__front"></div>
+        <div class="deal__flap"></div>
+        <div class="deal__seal" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#rp-glyph"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <p class="deal-toast" data-deal-toast role="status" aria-live="polite" hidden><svg class="ico"><use href="#i-check"/></svg> 10% off added to your booking</p>
+</body>
+</html>
